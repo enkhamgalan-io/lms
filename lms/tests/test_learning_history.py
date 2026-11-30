@@ -30,7 +30,7 @@ class TestLearningHistory(BaseTestUtils):
 				"date": "2026-10-05",
 			}
 		).insert(ignore_permissions=True)
-		quiz = self._create_quiz(self._create_quiz_questions(), title=f"History Quiz {h}").name
+		quiz = self.quiz = self._create_quiz(self._create_quiz_questions(), title=f"History Quiz {h}").name
 		# As a quiz placed in one of the course's lessons has it; submissions fetch it from here.
 		frappe.db.set_value("LMS Quiz", quiz, "course", self.course)
 		# Two attempts at one quiz: the history keeps the better one.
@@ -81,3 +81,8 @@ class TestLearningHistory(BaseTestUtils):
 	def test_another_learner_is_refused(self):
 		with self.assertRaises(frappe.PermissionError):
 			self.history(self.peer)
+
+	def test_a_quiz_that_hides_its_score_is_hidden_from_the_member_only(self):
+		frappe.db.set_value("LMS Quiz", self.quiz, "show_score", 0)
+		self.assertIsNone(self.history(self.member.name)[self.course]["score"])
+		self.assertEqual(self.history(self.moderator)[self.course]["score"], 90)

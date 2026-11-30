@@ -3828,23 +3828,22 @@ def get_learning_history(username: str) -> list[dict]:
 
 
 def _course_quiz_scores(member: str) -> dict[str, float]:
-	"""Per course, the mean of the member's best percentage on each graded quiz they took."""
+	"""Per course, the mean of the member's best percentage on each graded quiz they took.
+	A member reading their own history does not get the quizzes that hide their score."""
 	submissions = frappe.get_all(
 		"LMS Quiz Submission", {"member": member, "course": ("is", "set")}, ["quiz", "course", "percentage"]
 	)
-	opinion = set(
+	quizzes = [row.quiz for row in submissions] or [""]
+	skipped = set(
 		frappe.get_all(
-			"LMS Quiz",
-			{
-				"name": ("in", [row.quiz for row in submissions] or [""]),
-				"quiz_type": ("in", ("Survey", "Poll")),
-			},
-			pluck="name",
+			"LMS Quiz", {"name": ("in", quizzes), "quiz_type": ("in", ("Survey", "Poll"))}, pluck="name"
 		)
 	)
+	if member == frappe.session.user:
+		skipped.update(frappe.get_all("LMS Quiz", {"name": ("in", quizzes), "show_score": 0}, pluck="name"))
 	best: dict[tuple[str, str], float] = {}
 	for row in submissions:
-		if row.quiz in opinion:
+		if row.quiz in skipped:
 			continue
 		key = (row.course, row.quiz)
 		best[key] = max(best.get(key, 0.0), flt(row.percentage))
