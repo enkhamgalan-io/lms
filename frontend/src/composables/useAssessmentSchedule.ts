@@ -19,7 +19,7 @@ export const formatScheduleDate = (
 	if (!value) return ''
 	const date = new Date(value)
 	if (Number.isNaN(date.getTime())) return String(value)
-	return date.toLocaleString()
+	return date.toLocaleString(document.documentElement.lang || undefined)
 }
 
 // The clock ticks only while scheduling is on, so an unscheduled card leaves
