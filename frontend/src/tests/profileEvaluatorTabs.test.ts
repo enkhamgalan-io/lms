@@ -107,6 +107,11 @@ const setup = (viewer: SessionUser, username: string, roles: string[]) => {
 						name: 'ProfileCertificates',
 						component: tab('certificates'),
 					},
+					{
+						path: 'history',
+						name: 'ProfileHistory',
+						component: tab('history'),
+					},
 					{ path: 'roles', name: 'ProfileRoles', component: tab('roles') },
 					{ path: 'slots', name: 'ProfileEvaluator', component: tab('slots') },
 					{
@@ -236,4 +241,14 @@ describe('Profile evaluator tabs', () => {
 			expect(mounted).not.toContain(segment)
 		}
 	)
+})
+
+describe('Profile history tab', () => {
+	it('a deep link to /history opens the history tab', async () => {
+		const ctx = setup(STUDENT, 'stu', ['LMS Student'])
+		const { wrapper } = await open(ctx, '/user/stu/history')
+
+		expect(ctx.router.currentRoute.value.name).toBe('ProfileHistory')
+		expect(wrapper.find('[data-testid="tab"]').text()).toBe('history')
+	})
 })
