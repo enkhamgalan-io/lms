@@ -132,3 +132,17 @@ def on_login(login_manager):
 	default_app = frappe.db.get_single_value("System Settings", "default_app")
 	if default_app == "lms":
 		frappe.local.response["home_page"] = get_lms_route()
+
+
+def guests_use_site_language():
+	"""A guest sees the site's language, not the one their browser asks for.
+
+	Frappe gives a guest the first browser language it knows, so an English browser opens
+	the login page in English on a Mongolian site. A language picked on purpose, by
+	``_lang`` or the ``preferred_language`` cookie, still wins.
+	"""
+	if frappe.session.user != "Guest" or frappe.form_dict._lang:
+		return
+	if frappe.request and frappe.request.cookies.get("preferred_language"):
+		return
+	frappe.local.lang = frappe.get_system_settings("language") or "en"

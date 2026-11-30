@@ -19227,3 +19227,11 @@ msgstr "Гэрчилгээний загвар тохируулагдаагүй �
 
 msgid "Please upload a valid ZIP file."
 msgstr "Хүчинтэй ZIP файл байршуулна уу."
+
+#: frappe/www/login.html
+msgid "Reset link emailed"
+msgstr "Сэргээх холбоос и-мэйлээр илгээгдлээ"
+
+#: frappe/www/login.html
+msgid "QR code to scan with your authenticator app"
+msgstr "Баталгаажуулах апп-аараа уншуулах QR код"
