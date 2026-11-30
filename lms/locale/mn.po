@@ -96,7 +96,7 @@ msgstr "<a href=\"/lms/courses\">LMS порталд зочлоорой</a>"
 #. Paragraph text in the Learning Workspace
 #: lms/lms/workspace/learning/learning.json:17
 msgid "<a href=\"/lms/courses/new/edit\">Create a Course</a>"
-msgstr "<a href=\"/lms/courses/new/edit\">Курс үүсгэх</a>"
+msgstr "<a href=\"/lms/courses/new/edit\">Сургалт үүсгэх</a>"
 
 #. Paragraph text in the Learning Workspace
 #: lms/lms/workspace/learning/learning.json:17
@@ -162,7 +162,7 @@ msgstr "Шинэ багц нийтлэгдсэн байна "
 #: lms/lms/doctype/lms_course/lms_course.py:316
 #, python-brace-format
 msgid "A new course '{0}' has been published that might interest you. Check it out!"
-msgstr "Танд сонирхолтой байж магадгүй '{0}' гэсэн шинэ курс хэвлэгдсэн байна. Үүнийг үзээрэй!"
+msgstr "Танд сонирхолтой байж магадгүй '{0}' гэсэн шинэ сургалт хэвлэгдсэн байна. Үүнийг үзээрэй!"
 
 #: lms/templates/emails/published_course_notification.html:7
 msgid "A new course has been published on "
@@ -172,7 +172,7 @@ msgstr "Шинэ сургалт нийтлэгдсэн байна "
 #: lms/lms/doctype/lms_course/lms_course.py:279
 #, python-brace-format
 msgid "A new course has been published on {0}"
-msgstr "{0} дээр шинэ курс нийтлэгдсэн."
+msgstr "{0} дээр шинэ сургалт нийтлэгдсэн."
 
 #: frontend/src/pages/Programs/Programs.vue:294
 msgid "A program puts courses in order, like a path for new hires or a full certification track."
@@ -301,7 +301,7 @@ msgstr "Сургалт нэмэх"
 
 #: frontend/src/pages/Forms/ProgramForm.vue:178
 msgid "Add Course to Program"
-msgstr "Хөтөлбөрт курс нэмэх"
+msgstr "Хөтөлбөрт сургалт нэмэх"
 
 #: frontend/src/components/ChapterRow.vue:215
 msgid "Add Lesson"
@@ -463,7 +463,7 @@ msgstr "Бүртгэх суралцагчдаа нэмнэ үү"
 #: frontend/src/pages/Batches/BatchDetail.vue:45
 #: frontend/src/pages/Forms/AnnouncementForm.vue:96
 msgid "Add students to the batch to make an announcement"
-msgstr "Зарлал хийхийн тулд оюутнуудыг багцад нэмнэ үү"
+msgstr "Зарлал хийхийн тулд суралцагчдыг багцад нэмнэ үү"
 
 #: frontend/src/components/Courses/CourseDetailsSection.vue:31
 #: frontend/src/components/Courses/CourseDetailsSection.vue:53
@@ -832,7 +832,7 @@ msgstr "Та энэ үнэлгээг цуцлахдаа итгэлтэй бай�
 
 #: frontend/src/components/Sidebar/UserDropdown.vue:266
 msgid "Are you sure you want to clear the demo data? This would delete the course \"A guide  to Frappe Learning\" along with all its associated data. This action cannot be undone."
-msgstr "Та демо өгөгдлийг арилгахыг хүсэж байна уу? Энэ нь \"Frappe Learning-ийн гарын авлага\" курс болон холбогдох бүх өгөгдлийг устгах болно. Энэ үйлдлийг буцаах боломжгүй."
+msgstr "Та демо өгөгдлийг арилгахыг хүсэж байна уу? Энэ нь \"Frappe Learning-ийн гарын авлага\" сургалт болон холбогдох бүх өгөгдлийг устгах болно. Энэ үйлдлийг буцаах боломжгүй."
 
 #: frontend/src/pages/Forms/ProgramForm.vue:590
 msgid "Are you sure you want to delete this program? This action cannot be undone."
@@ -1501,7 +1501,7 @@ msgstr "Бизнес эрхлэгч"
 
 #: frontend/src/components/CourseCardOverlay.vue:60
 msgid "Buy this course"
-msgstr "Энэ курсийг худалдаж аваарай"
+msgstr "Энэ сургалтыг худалдаж аваарай"
 
 #: lms/templates/emails/lms_message.html:11
 msgid "By"
@@ -1649,11 +1649,11 @@ msgstr "Гэрчилгээ"
 #. Label of the certification_template (Link) field in DocType 'LMS Settings'
 #: lms/lms/doctype/lms_settings/lms_settings.json:264
 msgid "Certificate Email Template"
-msgstr "Сертификатын имэйл загвар"
+msgstr "Гэрчилгээний имэйл загвар"
 
 #: lms/templates/emails/certification.html:13
 msgid "Certificate Link"
-msgstr "Сертификатын холбоос"
+msgstr "Гэрчилгээний холбоос"
 
 #: lms/lms/api.py:3724
 #, python-brace-format
@@ -1666,18 +1666,18 @@ msgstr "Төгсөлтийн гэрчилгээ"
 
 #: frontend/src/pages/Courses/CoursePublishSettings.vue:118
 msgid "Certificate price"
-msgstr "Сертификатын үнэ"
+msgstr "Гэрчилгээний үнэ"
 
 #: frontend/src/components/Modals/Event.vue:358
 msgid "Certificate saved successfully"
-msgstr "Сертификатыг амжилттай хадгалсан"
+msgstr "Гэрчилгээг амжилттай хадгалсан"
 
 #. Label of a Workspace Sidebar Item
 #: frontend/src/pages/Profile.vue:292
 #: frontend/src/pages/ProfileCertificates.vue:4
 #: lms/workspace_sidebar/learning.json:110
 msgid "Certificates"
-msgstr "Сертификатууд"
+msgstr "Гэрчилгээ"
 
 #: frontend/src/pages/Forms/BulkCertificatesForm.vue:129
 msgid "Certificates are not enabled for this batch."
@@ -1685,11 +1685,11 @@ msgstr "Энэ багцад гэрчилгээ идэвхжээгүй байна
 
 #: frontend/src/pages/Forms/BulkCertificatesForm.vue:192
 msgid "Certificates generated successfully"
-msgstr "Сертификатууд амжилттай үүсгэгдлээ"
+msgstr "Гэрчилгээ амжилттай үүсгэгдлээ"
 
 #: frontend/src/pages/Courses/CoursePublishSettings.vue:151
 msgid "Certificates render from a Print Format. Build or customize templates from the desk."
-msgstr "Сертификатууд нь Хэвлэх форматаас харагдана. Ширээнээс загваруудыг бүтээх эсвэл өөрчлөх боломжтой."
+msgstr "Гэрчилгээ нь Хэвлэх форматаас харагдана. Ширээнээс загваруудыг бүтээх эсвэл өөрчлөх боломжтой."
 
 #: frontend/src/pages/Statistics.vue:108
 msgid "Certificates your learners earn show up here, day by day."
@@ -1746,7 +1746,7 @@ msgstr "Энэ сургалтын гэрчилгээг идэвхжүүлээг�
 #: frontend/src/components/Setup/SetupPreview.vue:216
 #: frontend/src/pages/Statistics.vue:105
 msgid "Certifications"
-msgstr "Сертификатууд"
+msgstr "Гэрчилгээ"
 
 #. Label of the certifications (Check) field in DocType 'LMS Settings'
 #: lms/lms/doctype/lms_settings/lms_settings.json:477
@@ -1991,7 +1991,7 @@ msgstr "Ангилал:"
 
 #: frontend/src/pages/Batches/BatchDetail.vue:210
 msgid "Classes"
-msgstr "Хичээлүүд"
+msgstr "Шууд хичээлүүд"
 
 #: frontend/src/pages/Batches/components/LiveClass.vue:312
 msgid "Classes your instructors schedule show up here, with a link to join."
@@ -2386,7 +2386,7 @@ msgstr "Баталгаажуулах имэйлийн загвар"
 
 #: lms/lms/doctype/lms_certificate/lms_certificate.py:41
 msgid "Congratulations on getting certified!"
-msgstr "Сертификат авсанд баяр хүргэе!"
+msgstr "Гэрчилгээ авсанд баяр хүргэе!"
 
 #: frontend/src/components/Profile/ProfileEvaluatorCalendar.vue:138
 msgid "Connect"
@@ -2697,7 +2697,7 @@ msgstr "Купоныг амжилттай шинэчиллээ"
 #: lms/lms/report/course_progress_summary/course_progress_summary.py:51
 #: lms/lms/workspace/learning/learning.json:39
 msgid "Course"
-msgstr "Курс"
+msgstr "Сургалт"
 
 #. Name of a DocType
 #. Label of the chapter (Link) field in DocType 'Course Lesson'
@@ -2752,7 +2752,7 @@ msgstr "Сургалтын тоо"
 #: lms/lms/doctype/lms_quiz_submission/lms_quiz_submission.json:178
 #: lms/lms/doctype/lms_video_watch_duration/lms_video_watch_duration.json:144
 msgid "Course Creator"
-msgstr "Курс бүтээгч"
+msgstr "Сургалт бүтээгч"
 
 #. Label of a Card Break in the Learning Workspace
 #: lms/lms/workspace/learning/learning.json:31
@@ -2810,7 +2810,7 @@ msgstr "Сургалтын тоймууд"
 #. Label of the section_break_7 (Section Break) field in DocType 'LMS Course'
 #: lms/lms/doctype/lms_course/lms_course.json:140
 msgid "Course Settings"
-msgstr "Курсын тохиргоо"
+msgstr "Сургалтын тохиргоо"
 
 #. Label of a Card Break in the Learning Workspace
 #: lms/lms/workspace/learning/learning.json:99
@@ -2832,7 +2832,7 @@ msgstr "Сургалтын гарчиг"
 
 #: frontend/src/pages/Forms/BatchCourseForm.vue:122
 msgid "Course added to batch successfully"
-msgstr "Курсыг багцад амжилттай нэмлээ"
+msgstr "Сургалтыг багцад амжилттай нэмлээ"
 
 #: frontend/src/pages/Forms/ProgramForm.vue:529
 msgid "Course added to program successfully"
@@ -2840,7 +2840,7 @@ msgstr "Сургалтыг хөтөлбөрт амжилттай нэмлээ"
 
 #: frontend/src/pages/Forms/ProgramForm.vue:531
 msgid "Course already added to program"
-msgstr "Хөтөлбөрт аль хэдийн курс нэмэгдсэн"
+msgstr "Хөтөлбөрт аль хэдийн сургалт нэмэгдсэн"
 
 #: lms/lms/course_import_export.py:1072
 #, python-brace-format
@@ -2857,15 +2857,15 @@ msgstr "Сургалтын агуулга удахгүй!"
 
 #: frontend/src/pages/Forms/NewCourseForm.vue:361
 msgid "Course created successfully"
-msgstr "Курс амжилттай үүсгэгдсэн"
+msgstr "Сургалт амжилттай үүсгэгдсэн"
 
 #: frontend/src/components/CourseCreatorCard.vue:139
 msgid "Course creator"
-msgstr "Курс бүтээгч"
+msgstr "Сургалт бүтээгч"
 
 #: frontend/src/pages/Courses/CourseForm.vue:249
 msgid "Course deleted successfully"
-msgstr "Курсийг амжилттай устгасан"
+msgstr "Сургалтыг амжилттай устгасан"
 
 #: frontend/src/pages/Forms/NewCourseForm.vue:92
 msgid "Course description"
@@ -2877,7 +2877,7 @@ msgstr "Сургалтын дэлгэрэнгүй мэдээлэл"
 
 #: frontend/src/pages/Courses/CourseDetail.vue:443
 msgid "Course editor"
-msgstr "Курсын редактор"
+msgstr "Сургалтын редактор"
 
 #: lms/lms/course_import_export.py:282
 msgid "Course export failed"
@@ -2893,7 +2893,7 @@ msgstr "Сургалтын сонголтууд"
 
 #: lms/lms/doctype/lms_certificate/lms_certificate.py:77
 msgid "Course or Batch is required to issue a certificate."
-msgstr "Сертификат олгохын тулд курс эсвэл багц шаардлагатай."
+msgstr "Гэрчилгээ олгохын тулд сургалт эсвэл багц шаардлагатай."
 
 #: frontend/src/components/Courses/CourseOverviewSection.vue:4
 msgid "Course overview"
@@ -2901,7 +2901,7 @@ msgstr "Сургалтын тойм"
 
 #: frontend/src/pages/Courses/CoursePublishSettings.vue:63
 msgid "Course price"
-msgstr "Курсын үнэ"
+msgstr "Сургалтын үнэ"
 
 #: frontend/src/components/CourseCard.vue:121
 #: frontend/src/components/CourseCardOverlay.vue:13
@@ -2910,30 +2910,30 @@ msgstr "Сургалтын явц"
 
 #: frontend/src/pages/Courses/CourseDetail.vue:352
 msgid "Course published"
-msgstr "Нийтлэгдсэн курс"
+msgstr "Нийтлэгдсэн сургалт"
 
 #: frontend/src/components/Courses/CourseThumbnailField.vue:7
 #: frontend/src/pages/Forms/NewCourseForm.vue:73
 msgid "Course thumbnail"
-msgstr "Курсын өнгөц зураг"
+msgstr "Сургалтын өнгөц зураг"
 
 #: frontend/src/pages/Courses/CourseDetail.vue:352
 msgid "Course unpublished"
-msgstr "Курс нийтлэгдээгүй"
+msgstr "Сургалт нийтлэгдээгүй"
 
 #: frontend/src/pages/Courses/CourseForm.vue:229
 msgid "Course updated successfully"
-msgstr "Курс амжилттай шинэчлэгдсэн"
+msgstr "Сургалт амжилттай шинэчлэгдсэн"
 
 #: lms/lms/doctype/lms_batch/lms_batch.py:184
 #, python-brace-format
 msgid "Course {0} has already been added to this batch."
-msgstr "{0} курс энэ багцад аль хэдийн нэмэгдсэн байна."
+msgstr "{0} сургалт энэ багцад аль хэдийн нэмэгдсэн байна."
 
 #: lms/lms/doctype/lms_program/lms_program.py:32
 #, python-brace-format
 msgid "Course {0} has already been added to this program."
-msgstr "{0} курс энэ хөтөлбөрт аль хэдийн нэмэгдсэн байна."
+msgstr "{0} сургалт энэ хөтөлбөрт аль хэдийн нэмэгдсэн байна."
 
 #. Label of the courses (Table) field in DocType 'LMS Batch'
 #. Label of the show_courses (Check) field in DocType 'LMS Settings'
@@ -3019,7 +3019,7 @@ msgstr "Үүсгэх"
 
 #: lms/lms/doctype/lms_certificate_evaluation/lms_certificate_evaluation.js:7
 msgid "Create Certificate"
-msgstr "Сертификат үүсгэх"
+msgstr "Гэрчилгээ үүсгэх"
 
 #: frontend/src/components/Controls/Link.vue:68
 #: frontend/src/components/Controls/Link.vue:74
@@ -3028,7 +3028,7 @@ msgstr "Шинээр үүсгэх"
 
 #: lms/templates/onboarding_header.html:19
 msgid "Create a Course"
-msgstr "Курс үүсгэх"
+msgstr "Сургалт үүсгэх"
 
 #: frontend/src/components/Sidebar/AppSidebar.vue:409
 msgid "Create a batch"
@@ -3040,7 +3040,7 @@ msgstr "Бүлэг үүсгэх"
 
 #: frontend/src/components/Sidebar/AppSidebar.vue:400
 msgid "Create a course"
-msgstr "Курс үүсгэх"
+msgstr "Сургалт үүсгэх"
 
 #: frontend/src/components/Sidebar/AppSidebar.vue:410
 msgid "Create a live class"
@@ -3086,7 +3086,7 @@ msgstr "Багц үүсгэх"
 
 #: frontend/src/components/Sidebar/AppSidebar.vue:397
 msgid "Creating a course"
-msgstr "Курс үүсгэх"
+msgstr "Сургалт үүсгэх"
 
 #. Label of the currency (Link) field in DocType 'LMS Batch'
 #. Label of the currency (Link) field in DocType 'LMS Course'
@@ -3298,7 +3298,7 @@ msgstr "Бүлгийг устгах"
 
 #: frontend/src/pages/Courses/CourseForm.vue:260
 msgid "Delete Course"
-msgstr "Курсийг устгах"
+msgstr "Сургалтыг устгах"
 
 #: frontend/src/components/ChapterRow.vue:186
 msgid "Delete Lesson"
@@ -3368,15 +3368,15 @@ msgstr "Эдгээр дасгалуудыг устгаснаар тэдгээр�
 
 #: frontend/src/pages/Batches/BatchForm.vue:573
 msgid "Deleting this batch will also delete all its data including enrolled students, linked courses, assessments, feedback and discussions. Are you sure you want to continue?"
-msgstr "Энэ багцыг устгаснаар бүртгүүлсэн оюутнууд, холбогдсон хичээлүүд, үнэлгээ, санал хүсэлт болон хэлэлцүүлэг зэрэг бүх өгөгдөл устах болно. Та үргэлжлүүлэхийг хүсч байна уу?"
+msgstr "Энэ багцыг устгаснаар бүртгүүлсэн суралцагчид, холбогдсон хичээлүүд, үнэлгээ, санал хүсэлт болон хэлэлцүүлэг зэрэг бүх өгөгдөл устах болно. Та үргэлжлүүлэхийг хүсч байна уу?"
 
 #: frontend/src/components/CourseOutline.vue:285
 msgid "Deleting this chapter will also delete all its lessons and permanently remove it from the course. This action cannot be undone. Are you sure you want to continue?"
-msgstr "Энэ бүлгийг устгаснаар бүх хичээлүүд устаж, курсээс бүрмөсөн хасагдана. Энэ үйлдлийг буцаах боломжгүй. Та үргэлжлүүлэхийг хүсч байна уу?"
+msgstr "Энэ бүлгийг устгаснаар бүх хичээлүүд устаж, сургалтаас бүрмөсөн хасагдана. Энэ үйлдлийг буцаах боломжгүй. Та үргэлжлүүлэхийг хүсч байна уу?"
 
 #: frontend/src/components/CourseOutline.vue:259
 msgid "Deleting this lesson will permanently remove it from the course. This action cannot be undone. Are you sure you want to continue?"
-msgstr "Энэ хичээлийг устгаснаар үүнийг курсээс бүрмөсөн устгах болно. Энэ үйлдлийг буцаах боломжгүй. Та үргэлжлүүлэхийг хүсч байна уу?"
+msgstr "Энэ хичээлийг устгаснаар үүнийг сургалтаас бүрмөсөн устгах болно. Энэ үйлдлийг буцаах боломжгүй. Та үргэлжлүүлэхийг хүсч байна уу?"
 
 #: frontend/src/pages/Forms/QuizForm.vue:490
 msgid "Deleting this quiz permanently removes it and its submissions. This action cannot be undone. Are you sure you want to continue?"
@@ -3963,7 +3963,7 @@ msgstr "Видеог дуусгахыг албадах"
 #: frontend/src/pages/Courses/CourseDetail.vue:106
 #: frontend/src/pages/Courses/CourseDetail.vue:121
 msgid "Enroll"
-msgstr "Бүртгүүлэх"
+msgstr "Бүртгэх"
 
 #: frontend/src/pages/Forms/ProgramForm.vue:179
 msgid "Enroll Member to Program"
@@ -4018,7 +4018,7 @@ msgstr "Бүртгүүлсэн огноо"
 #: frontend/src/components/CourseCard.vue:63
 #: frontend/src/pages/Programs/ProgramEnrollment.vue:70
 msgid "Enrolled Students"
-msgstr "Бүртгүүлсэн оюутнууд"
+msgstr "Бүртгүүлсэн суралцагчид"
 
 #: frontend/src/pages/Batches/BatchForm.vue:79
 msgid "Enrollment & Certification"
@@ -4687,7 +4687,7 @@ msgstr "Нийтийн мэдээлэлд {0}-ийг бөглөнө үү"
 
 #: frontend/src/components/AssessmentPlugin.vue:54
 msgid "Filter assignments by course"
-msgstr "Даалгавруудыг курсээр шүүх"
+msgstr "Даалгавруудыг сургалтаар шүүх"
 
 #: frontend/src/pages/QuizSubmissions.vue:37
 #: frontend/src/pages/QuizSubmissions.vue:38
@@ -4881,7 +4881,7 @@ msgstr "Үүсгэх"
 #: frontend/src/pages/Batches/BatchDetail.vue:277
 #: frontend/src/pages/Forms/BulkCertificatesForm.vue:2
 msgid "Generate Certificates"
-msgstr "Сертификат үүсгэх"
+msgstr "Гэрчилгээ үүсгэх"
 
 #: lms/lms/doctype/lms_certificate_request/lms_certificate_request.js:15
 msgid "Generate Google Meet Link"
@@ -4889,7 +4889,7 @@ msgstr "Google Meet холбоос үүсгэх"
 
 #: frontend/src/components/CourseCardOverlay.vue:95
 msgid "Get Certificate"
-msgstr "Сертификат авах"
+msgstr "Гэрчилгээ авах"
 
 #: frontend/src/components/CertificationLinks.vue:33
 #: frontend/src/components/CertificationLinks.vue:48
@@ -5554,7 +5554,7 @@ msgstr "Буруу бүлэг."
 
 #: lms/lms/course_import_export.py:486
 msgid "Invalid course ZIP: Missing course.json"
-msgstr "Курсын ZIP код буруу байна: course.json байхгүй байна"
+msgstr "Сургалтын ZIP код буруу байна: course.json байхгүй байна"
 
 #: lms/lms/api.py:3765 lms/lms/api.py:3785 lms/lms/bulk_enrollment.py:401
 msgid "Invalid course or batch."
@@ -5562,7 +5562,7 @@ msgstr "Сургалт эсвэл багц буруу байна."
 
 #: lms/lms/api.py:2310 lms/lms/api.py:2316 lms/lms/api.py:2322
 msgid "Invalid course or chapter name"
-msgstr "Буруу курс эсвэл бүлгийн нэр"
+msgstr "Буруу сургалт эсвэл бүлгийн нэр"
 
 #: lms/lms/api.py:3677
 msgid "Invalid course."
@@ -5647,7 +5647,7 @@ msgstr "Багаа урь"
 
 #: frontend/src/components/Sidebar/AppSidebar.vue:334
 msgid "Invite your team and students"
-msgstr "Баг хамт олон болон оюутнуудаа урьж байна"
+msgstr "Баг хамт олон болон суралцагчдаа урьж байна"
 
 #: frontend/src/pages/Batches/components/LiveClass.vue:77
 msgid "Invites not sent"
@@ -5742,7 +5742,7 @@ msgstr "Гаргасан огноо"
 
 #: frontend/src/components/Sidebar/AppSidebar.vue:430
 msgid "Issue a Certificate"
-msgstr "Сертификат олгох"
+msgstr "Гэрчилгээ олгох"
 
 #: frontend/src/pages/Courses/CoursePublishSettings.vue:74
 #: frontend/src/pages/Courses/CoursePublishSettings.vue:87
@@ -6009,7 +6009,7 @@ msgstr "LMS купоны зүйл"
 #: lms/lms/doctype/lms_course/lms_course.json:328
 #: lms/lms/doctype/lms_payment/lms_payment.json:142
 msgid "LMS Course"
-msgstr "LMS курс"
+msgstr "LMS сургалт"
 
 #. Name of a DocType
 #: lms/lms/doctype/lms_course_interest/lms_course_interest.json:42
@@ -6019,7 +6019,7 @@ msgstr "LMS сургалтын сонирхол"
 #. Name of a DocType
 #: lms/lms/doctype/lms_course_mentor_mapping/lms_course_mentor_mapping.json:42
 msgid "LMS Course Mentor Mapping"
-msgstr "LMS курсын зөвлөгчийн зураглал"
+msgstr "LMS сургалтын зөвлөгчийн зураглал"
 
 #. Name of a DocType
 #: lms/lms/doctype/lms_course_progress/lms_course_progress.json:107
@@ -6029,7 +6029,7 @@ msgstr "LMS сургалтын явц"
 #. Name of a DocType
 #: lms/lms/doctype/lms_course_review/lms_course_review.json:48
 msgid "LMS Course Review"
-msgstr "LMS курсын тойм"
+msgstr "LMS сургалтын тойм"
 
 #. Name of a DocType
 #: lms/lms/doctype/lms_enrollment/lms_enrollment.json:150
@@ -6084,7 +6084,7 @@ msgstr "LMS хөтөлбөр"
 #. Name of a DocType
 #: lms/lms/doctype/lms_program_course/lms_program_course.json:37
 msgid "LMS Program Course"
-msgstr "LMS хөтөлбөрийн курс"
+msgstr "LMS хөтөлбөрийн сургалт"
 
 #. Name of a DocType
 #: lms/lms/doctype/lms_program_member/lms_program_member.json:47
@@ -6174,7 +6174,7 @@ msgstr "LMS эх сурвалж"
 #: lms/lms/doctype/lms_video_watch_duration/lms_video_watch_duration.json:156
 #: lms/lms/doctype/user_skill/user_skill.json:47
 msgid "LMS Student"
-msgstr "LMS-ийн оюутан"
+msgstr "LMS-ийн суралцагч"
 
 #. Name of a DocType
 #: lms/lms/doctype/lms_test_case/lms_test_case.json:49
@@ -6634,7 +6634,7 @@ msgstr "LMS-ийг анхдагч гэр болгох"
 
 #: frontend/src/components/Notes/Notes.vue:8
 msgid "Make notes for quick revision. Press / for menu."
-msgstr "Хурдан засварлахын тулд тэмдэглэл хөтлөөрэй. Цэсийг харахын тулд / товчийг дарна уу."
+msgstr "Давтахад хялбар болгож тэмдэглэл хөтлөөрэй. Цэс нээхийн тулд / дарна уу."
 
 #: frontend/src/components/Modals/Event.vue:137
 msgid "Make this certificate visible to the participant."
@@ -7329,7 +7329,7 @@ msgstr "Шинэ купон"
 #: frontend/src/pages/Forms/NewCourseForm.vue:2
 #: frontend/src/pages/Home/AdminHome.vue:160 lms/www/_lms.py:123
 msgid "New Course"
-msgstr "Шинэ курс"
+msgstr "Шинэ сургалт"
 
 #: frontend/src/pages/Forms/EmailTemplateForm.vue:2
 msgid "New Email Template"
@@ -7450,7 +7450,7 @@ msgstr "Шинэ асуулт"
 #: lms/lms/utils.py:753
 #, python-brace-format
 msgid "New reply on the topic {0} in course {1}"
-msgstr "{1} курсэд {0} сэдэвт шинэ хариулт байна"
+msgstr "{1} сургалтад {0} сэдэвт шинэ хариулт байна"
 
 #: frontend/src/components/Discussions.vue:11
 #: frontend/src/components/Discussions.vue:119
@@ -7525,7 +7525,7 @@ msgstr "Оролдлого үлдээгүй."
 
 #: lms/templates/certificates_section.html:23
 msgid "No certificates"
-msgstr "Сертификат байхгүй"
+msgstr "Гэрчилгээ байхгүй"
 
 #: frontend/src/pages/Batches/BatchDetail.vue:63
 #: frontend/src/pages/Courses/CourseDetail.vue:37
@@ -7543,7 +7543,7 @@ msgstr "Хурлын хаяг алга"
 #: frontend/src/pages/Home/AdminHome.vue:141
 #: lms/templates/courses_created.html:14
 msgid "No courses created"
-msgstr "Ямар ч курс үүсгээгүй"
+msgstr "Ямар ч сургалт үүсгээгүй"
 
 #: frontend/src/pages/Courses/Courses.vue:398
 msgid "No courses created by you"
@@ -7673,7 +7673,7 @@ msgstr "Илэрц олдсонгүй"
 
 #: frontend/src/components/Modals/EvaluationModal.vue:87
 msgid "No slots available for the selected course."
-msgstr "Сонгосон курсэд зориулсан слот байхгүй байна."
+msgstr "Сонгосон сургалтад зориулсан слот байхгүй байна."
 
 #: frontend/src/components/Modals/VideoStatistics.vue:92
 msgid "No statistics available for this video."
@@ -7685,11 +7685,11 @@ msgstr "Суралцагч нэмээгүй байна"
 
 #: frontend/src/pages/Batches/components/AdminBatchDashboard.vue:108
 msgid "No students enrolled yet"
-msgstr "Одоогоор бүртгүүлсэн оюутан байхгүй байна"
+msgstr "Одоогоор бүртгүүлсэн суралцагч байхгүй байна"
 
 #: frontend/src/pages/Forms/AnnouncementForm.vue:167 lms/lms/api.py:2090
 msgid "No students in this batch"
-msgstr "Энэ бүлэгт оюутан байхгүй"
+msgstr "Энэ бүлэгт суралцагч байхгүй"
 
 #: frontend/src/pages/Batches/components/AdminBatchDashboard.vue:35
 msgid "No students in this batch yet"
@@ -7702,7 +7702,7 @@ msgstr ""
 #: frontend/src/pages/Batches/components/AdminBatchDashboard.vue:107
 #: frontend/src/pages/Courses/CourseDashboard.vue:114
 msgid "No students match your search"
-msgstr "Таны хайлтад тохирох оюутан алга"
+msgstr "Таны хайлтад тохирох суралцагч алга"
 
 #: frontend/src/pages/ProgrammingExercises/ProgrammingExerciseSubmissions.vue:131
 msgid "No submissions yet"
@@ -7933,7 +7933,7 @@ msgstr "Ойлголт"
 
 #: frontend/src/pages/Batches/components/AdminBatchDashboard.vue:139
 msgid "Number of Students"
-msgstr "Оюутнуудын тоо"
+msgstr "Суралцагчдын тоо"
 
 #: frontend/src/pages/Batches/BatchForm.vue:72
 msgid "Number of seats available"
@@ -7953,7 +7953,7 @@ msgstr "Офлайн"
 
 #: frontend/src/components/CourseCardOverlay.vue:114
 msgid "On demand course video"
-msgstr "Хүсэлтийн дагуу хичээлийн видео"
+msgstr "Хүссэн үедээ үзэх видео хичээл"
 
 #: frontend/src/pages/Forms/JobForm.vue:305
 msgid "On site"
@@ -8019,7 +8019,7 @@ msgstr "Зөвхөн зургийн файл зөвшөөрнө."
 
 #: frontend/src/components/AssessmentPlugin.vue:53
 msgid "Only show assignments from the current course"
-msgstr "Зөвхөн одоогийн курсээс авсан даалгавруудыг харуулах"
+msgstr "Зөвхөн одоогийн сургалтаас авсан даалгавруудыг харуулах"
 
 #: frontend/src/pages/Batches/Batches.vue:62
 msgid "Only show batches that offer a certificate"
@@ -8027,7 +8027,7 @@ msgstr "Зөвхөн гэрчилгээ санал болгодог багцуу
 
 #: frontend/src/pages/Courses/Courses.vue:78
 msgid "Only show courses that offer a certificate"
-msgstr "Зөвхөн гэрчилгээ олгодог курсуудыг харуул"
+msgstr "Зөвхөн гэрчилгээ олгодог сургалтуудыг харуул"
 
 #: frontend/src/components/Quiz.vue:723
 msgid "Only students in a course or batch that uses this quiz can take it. Ask your instructor to add you."
@@ -8080,7 +8080,7 @@ msgstr "Нээлттэй даалгавар"
 
 #: lms/templates/emails/lms_message.html:13
 msgid "Open Course"
-msgstr "Нээлттэй курс"
+msgstr "Нээлттэй сургалт"
 
 #. Option for the 'Type' (Select) field in DocType 'LMS Question'
 #. Option for the 'Type' (Select) field in DocType 'LMS Quiz Question'
@@ -8336,7 +8336,7 @@ msgstr "Төлбөртэй гэрчилгээ"
 
 #: frontend/src/pages/Courses/CoursePublishSettings.vue:42
 msgid "Paid course"
-msgstr "Төлбөртэй курс"
+msgstr "Төлбөртэй сургалт"
 
 #. Option for the 'Type' (Select) field in DocType 'Job Opportunity'
 #. Option in a Select field in the job-opportunity Web Form
@@ -8486,7 +8486,7 @@ msgstr "Төлбөр "
 #: frontend/src/components/Settings/Transactions/TransactionForm.vue:75
 #: lms/lms/doctype/lms_payment/lms_payment.json:163
 msgid "Payment for Certificate"
-msgstr "Сертификатын төлбөр"
+msgstr "Гэрчилгээний төлбөр"
 
 #. Label of the payment_for_document (Dynamic Link) field in DocType 'LMS
 #. Payment'
@@ -8739,7 +8739,7 @@ msgstr "Төлбөртэй багц үүсгэхийн тулд Төлбөрий
 #: lms/lms/doctype/lms_course/lms_course.py:110
 #, python-brace-format
 msgid "Please install the Payments App to create a paid course. Refer to the documentation for more details. {0}"
-msgstr "Төлбөртэй курс үүсгэхийн тулд Төлбөрийн аппликейшнийг суулгана уу. Дэлгэрэнгүй мэдээллийг баримт бичгээс үзнэ үү. {0}"
+msgstr "Төлбөртэй сургалт үүсгэхийн тулд Төлбөрийн аппликейшнийг суулгана уу. Дэлгэрэнгүй мэдээллийг баримт бичгээс үзнэ үү. {0}"
 
 #: frontend/src/pages/Billing.vue:376
 msgid "Please let us know where you heard about us from."
@@ -8819,7 +8819,7 @@ msgstr "Сургалт сонгоно уу"
 
 #: frontend/src/components/Modals/EvaluationModal.vue:84
 msgid "Please select a course to view available slots."
-msgstr "Боломжтой слотуудыг харахын тулд курс сонгоно уу."
+msgstr "Боломжтой слотуудыг харахын тулд сургалт сонгоно уу."
 
 #: frontend/src/pages/Forms/LiveClassForm.vue:355
 msgid "Please select a date."
@@ -9184,12 +9184,12 @@ msgstr "Хөтөлбөрүүд"
 #: lms/lms/doctype/lms_enrollment/lms_enrollment.json:95
 #: lms/lms/doctype/lms_program_member/lms_program_member.json:37
 msgid "Progress"
-msgstr "Дэвшил"
+msgstr "Явц"
 
 #: frontend/src/components/Programs/ProgramProgressSummary.vue:147
 #: lms/lms/report/course_progress_summary/course_progress_summary.py:77
 msgid "Progress (%)"
-msgstr "Ахиц дэвшил (%)"
+msgstr "Явц (%)"
 
 #: frontend/src/components/Programs/ProgramProgressSummary.vue:28
 msgid "Progress Distribution"
@@ -9212,7 +9212,7 @@ msgstr "Энэ хичээлийн ахиц дэвшлийг аль хэдийн 
 #: frontend/src/pages/Batches/components/AdminBatchDashboard.vue:136
 #: frontend/src/pages/Batches/components/AdminBatchDashboard.vue:146
 msgid "Progress of students in courses and assessments"
-msgstr "Хичээл болон үнэлгээний явцад суралцагчдын ахиц дэвшил"
+msgstr "Хичээл болон үнэлгээний явцад суралцагчдын явц"
 
 #: frontend/src/components/Settings/PaymentGateways/PaymentGatewayForm.vue:20
 msgid "Provider"
@@ -9833,7 +9833,7 @@ msgstr "Видео бичлэгийг үргэлжлүүлэх"
 
 #: frontend/src/pages/Home/Home.vue:172
 msgid "Resume where you left off"
-msgstr "Орхисон газраасаа үргэлжлүүлээрэй"
+msgstr "Зогссон газраасаа үргэлжлүүлээрэй"
 
 #: frontend/src/components/Profile/ProfileEvaluatorHours.vue:22
 #: frontend/src/components/Settings/Raven/WorkspaceMembers.vue:60
@@ -11015,17 +11015,17 @@ msgstr "Нийтлэх алхмууд"
 #: lms/lms/doctype/lms_enrollment/lms_enrollment.json:46
 #: lms/templates/signup-form.html:40
 msgid "Student"
-msgstr "Оюутан"
+msgstr "Суралцагч"
 
 #: frontend/src/pages/Courses/CourseDetail.vue:78
 #: frontend/src/pages/Courses/CourseDetail.vue:82
 #: frontend/src/pages/Courses/CourseDetail.vue:98
 msgid "Student View"
-msgstr "Оюутны үзэл бодол"
+msgstr "Суралцагчийн үзэл бодол"
 
 #: lms/lms/doctype/lms_enrollment/lms_enrollment.py:94
 msgid "Student is already enrolled in this course."
-msgstr "Оюутан энэ сургалтанд аль хэдийн бүртгүүлсэн байна."
+msgstr "Суралцагч энэ сургалтанд аль хэдийн бүртгүүлсэн байна."
 
 #: lms/lms/utils.py:2704
 msgid "Student not found."
@@ -11039,7 +11039,7 @@ msgstr "Суралцагч олдсонгүй."
 #: frontend/src/pages/Courses/CourseOverview.vue:45
 #: lms/lms/doctype/lms_settings/lms_settings.json:224
 msgid "Students"
-msgstr "Оюутнууд"
+msgstr "Суралцагчид"
 
 #: frontend/src/pages/Forms/QuizForm.vue:131
 msgid "Students answer in a rich-text editor (image embeds allowed)."
@@ -11070,7 +11070,7 @@ msgstr "Дараагийн хичээл нээгдэхээс өмнө сурал
 #. Description of the 'Paid Batch' (Check) field in DocType 'LMS Batch'
 #: lms/lms/doctype/lms_batch/lms_batch.json:125
 msgid "Students will be enrolled in a paid batch once they complete the payment"
-msgstr "Оюутнууд төлбөрөө төлсний дараа төлбөртэй бүлэгт хамрагдана"
+msgstr "Суралцагчид төлбөрөө төлсний дараа төлбөртэй бүлэгт хамрагдана"
 
 #: frontend/src/components/Enrollment/StudentPicker.vue:70
 msgid "Students you add will be listed here."
@@ -11487,7 +11487,7 @@ msgstr "Энэ төлбөрт хөнгөлөлт үзүүлсэн купон."
 #: lms/templates/emails/lms_course_interest.html:5
 #, python-brace-format
 msgid "The course {0} is now available on {1}."
-msgstr "{0} курс одоо {1} дээр боломжтой боллоо."
+msgstr "{0} сургалт одоо {1} дээр боломжтой боллоо."
 
 #: lms/lms/course_import_export.py:1079
 #, python-brace-format
@@ -11623,11 +11623,11 @@ msgstr "Сэдэв"
 
 #: frontend/src/components/CreateOutline.vue:12
 msgid "There are no chapters in this course. Create and manage chapters from here."
-msgstr "Энэ курсэд бүлэг байхгүй. Эндээс бүлгүүд үүсгэж, удирдана уу."
+msgstr "Энэ сургалтад бүлэг байхгүй. Эндээс бүлгүүд үүсгэж, удирдана уу."
 
 #: frontend/src/pages/Home/AdminHome.vue:147
 msgid "There are no courses currently. Create your first course to get started!"
-msgstr "Одоогоор ямар ч курс байхгүй байна. Эхлэхийн тулд анхны курсээ үүсгээрэй!"
+msgstr "Одоогоор ямар ч сургалт байхгүй байна. Эхлэхийн тулд анхны сургалтаа үүсгээрэй!"
 
 #: lms/lms/doctype/lms_batch/lms_batch.py:229
 #: lms/lms/doctype/lms_batch_enrollment/lms_batch_enrollment.py:136
@@ -11861,7 +11861,7 @@ msgstr "Энэ гишүүн одоогоор ачаалагдаагүй байн
 #: frontend/src/pages/Programs/ProgramEnrollment.vue:22
 #, python-brace-format
 msgid "This program consists of {0} courses"
-msgstr "Энэ хөтөлбөр нь {0} курсуудаас бүрдэнэ"
+msgstr "Энэ хөтөлбөр нь {0} сургалтуудаас бүрдэнэ"
 
 #: lms/lms/doctype/lms_quiz/lms_quiz.py:235
 msgid "This quiz"
@@ -12712,7 +12712,7 @@ msgstr "Аппликейшнуудыг харах"
 #: frontend/src/components/CertificationLinks.vue:9
 #: frontend/src/components/Modals/Event.vue:78
 msgid "View Certificate"
-msgstr "Сертификатыг харах"
+msgstr "Гэрчилгээг харах"
 
 #: frontend/src/pages/JobApplications.vue:249
 msgid "View Resume"
@@ -12863,7 +12863,7 @@ msgstr "Суралцагчид сургалтыг дуусгахад бүртг�
 
 #: frontend/src/pages/LessonForm.vue:25 frontend/src/pages/LessonForm.vue:45
 msgid "When on, anyone can preview this lesson without enrolling. Otherwise it is visible only to enrolled students."
-msgstr "Асаалттай үед хэн ч бүртгүүлэхгүйгээр энэ хичээлийг урьдчилан үзэх боломжтой. Бусад тохиолдолд зөвхөн бүртгүүлсэн оюутнуудад л харагдана."
+msgstr "Асаалттай үед хэн ч бүртгүүлэхгүйгээр энэ хичээлийг урьдчилан үзэх боломжтой. Бусад тохиолдолд зөвхөн бүртгүүлсэн суралцагчдад л харагдана."
 
 #: lms/templates/emails/batch_start_reminder_recorded.html:11
 msgid "When you feel ready, you can schedule an evaluation to get certified."
@@ -12960,11 +12960,11 @@ msgstr "Чи"
 #: lms/lms/doctype/lms_certificate_request/lms_certificate_request.py:165
 #, python-brace-format
 msgid "You already have an evaluation on {0} at {1} for the course {2}."
-msgstr "Та {2} курсын {0} дээр {1} үнэлгээтэй байна."
+msgstr "Та {2} сургалтын {0} дээр {1} үнэлгээтэй байна."
 
 #: frontend/src/pages/Courses/CourseCertification.vue:8
 msgid "You are already certified for this course. Click on the card below to open your certificate."
-msgstr "Та энэ сургалтанд аль хэдийн гэрчилгээ авсан байна. Сертификатаа нээхийн тулд доорх карт дээр дарна уу."
+msgstr "Та энэ сургалтанд аль хэдийн гэрчилгээ авсан байна. Гэрчилгээгээ нээхийн тулд доорх карт дээр дарна уу."
 
 #: lms/lms/api.py:317
 msgid "You are already enrolled for this batch."
@@ -13015,7 +13015,7 @@ msgstr "Та энэ зүйлийн хэлэлцүүлгийн сэдвүүдий
 
 #: lms/lms/utils.py:2696
 msgid "You are not authorized to view the students of this batch."
-msgstr "Та энэ бүлгийн оюутнуудыг үзэх эрхгүй."
+msgstr "Та энэ бүлгийн суралцагчдыг үзэх эрхгүй."
 
 #: lms/lms/doctype/lms_quiz/lms_quiz.py:801 lms/lms/utils.py:2470
 msgid "You are not authorized to view this quiz."
@@ -13300,7 +13300,7 @@ msgstr "Танд энэ бүлгийг устгах зөвшөөрөл байх�
 
 #: lms/lms/api.py:2141
 msgid "You do not have permission to delete this course."
-msgstr "Та энэ курсийг устгах эрхгүй."
+msgstr "Та энэ сургалтыг устгах эрхгүй."
 
 #: lms/lms/api.py:1545
 msgid "You do not have permission to delete this lesson."
@@ -13320,7 +13320,7 @@ msgstr "Танд энэ сургалтад суралцагч бүртгэх э�
 
 #: lms/lms/api.py:4618 lms/lms/api.py:4629
 msgid "You do not have permission to export this course."
-msgstr "Та энэ курсийг экспортлох зөвшөөрөлгүй байна."
+msgstr "Та энэ сургалтыг экспортлох зөвшөөрөлгүй байна."
 
 #: lms/lms/api.py:1692 lms/lms/api.py:2202
 msgid "You do not have permission to modify this chapter."
@@ -13723,19 +13723,19 @@ msgstr "дууссан"
 
 #: frontend/src/pages/Programs/StudentPrograms.vue:31
 msgid "course"
-msgstr "курс"
+msgstr "сургалт"
 
 #: lms/lms/api.py:2197 lms/lms/api.py:2817
 msgid "course must be a string"
-msgstr "курс нь тэмдэгт мөр байх ёстой"
+msgstr "сургалт нь тэмдэгт мөр байх ёстой"
 
 #: frontend/src/components/CourseReviews.vue:13
 msgid "course rating"
-msgstr "курсын үнэлгээ"
+msgstr "сургалтын үнэлгээ"
 
 #: frontend/src/pages/Programs/StudentPrograms.vue:31
 msgid "courses"
-msgstr "курсууд"
+msgstr "сургалтууд"
 
 #: lms/lms/email_account.py:159 lms/lms/email_account.py:357
 msgid "data must be an object"
@@ -13960,7 +13960,7 @@ msgstr "start нь тоо байх ёстой"
 
 #: frontend/src/pages/Programs/ProgramEnrollment.vue:73
 msgid "students"
-msgstr "оюутнууд"
+msgstr "суралцагчид"
 
 #. Option for the 'Event Type' (Select) field in DocType 'LMS Quiz Violation
 #. Log'
@@ -14145,7 +14145,7 @@ msgstr "{0} шинэ багц нийтэллээ {1}"
 #: lms/lms/doctype/lms_course/lms_course.py:312
 #, python-brace-format
 msgid "{0} has published a new course {1}"
-msgstr "{0} шинэ курс нийтэллээ {1}"
+msgstr "{0} шинэ сургалт нийтэллээ {1}"
 
 #: lms/templates/emails/job_report.html:4
 #, python-brace-format
@@ -16902,7 +16902,7 @@ msgstr "Тасалсан"
 #: frontend/src/pages/Batches/components/BatchAttendancePanel.vue:157
 #: lms/templates/analytics_report.html:49
 msgid "Class"
-msgstr "Хичээл"
+msgstr "Шууд хичээл"
 
 #: frontend/src/pages/Batches/components/BatchCard.vue:18
 #: frontend/src/pages/Batches/components/BatchOverlay.vue:21

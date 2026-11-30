@@ -1879,9 +1879,21 @@ def get_course_details(course: str):
 		from lms.lms.permissions import get_lesson_gate
 
 		_locked, resume = get_lesson_gate(course)
-		course_details.current_lesson = get_lesson_index(resume or course_details.membership.current_lesson)
+		course_details.current_lesson = get_lesson_index(
+			resume or get_resume_lesson(course, course_details.membership.current_lesson)
+		)
 
 	return course_details
+
+
+def get_resume_lesson(course: str, pointer: str) -> str:
+	"""The lesson "Continue" opens: the last one visited, unless the student finished it,
+	then the first unfinished one in course order."""
+	rows = get_ordered_lesson_rows(course)
+	completed = get_completed_lessons(course, rows)
+	if pointer not in completed:
+		return pointer
+	return next((row.name for row in rows if row.name not in completed), pointer)
 
 
 def get_categorized_courses(courses: list) -> dict:

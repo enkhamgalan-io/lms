@@ -43,7 +43,7 @@
 			/>
 			<HeaderButton
 				v-if="tab?.key === 'dashboard' && isAdmin && dashboardState === 'ready'"
-				:label="__('Enroll')"
+				:label="__('Enroll Students')"
 				icon="lucide-plus"
 				variant="solid"
 				@click="openStudentForm"
