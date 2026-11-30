@@ -321,6 +321,22 @@ class TestLessonLockingIntegration(BaseTestUtils):
 			self._set_pointer(self.lessons[1].name)
 			self.assertEqual(get_course_details(self.course.name).current_lesson, "1-2")
 
+		with self.subTest(case="skips_a_finished_pointer"):
+			self._set_pointer(self.lessons[0].name)
+			self.assertEqual(get_course_details(self.course.name).current_lesson, "1-2")
+
+	def test_continue_learning_skips_a_finished_lesson_without_the_gate(self):
+		# The student finished the last lesson first: "Continue" must not send them back
+		# to it while the first two are still to do.
+		from lms.lms.utils import get_course_details
+
+		self._complete(self.lessons[2].name)
+		self._set_pointer(self.lessons[2].name)
+		self.assertEqual(get_course_details(self.course.name).current_lesson, "1-1")
+
+		self._set_pointer(self.lessons[1].name)
+		self.assertEqual(get_course_details(self.course.name).current_lesson, "1-2")
+
 	def test_ordered_lesson_rows_carry_no_lesson_bodies(self):
 		# The lock rule needs names and order only; body/content would put the whole
 		# course text on the wire for every gated lesson view.

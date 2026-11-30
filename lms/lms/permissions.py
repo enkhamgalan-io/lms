@@ -680,7 +680,8 @@ def get_lesson_gate(course: str) -> tuple[set, str | None]:
 	pointer = frappe.db.get_value(
 		"LMS Enrollment", {"course": course, "member": frappe.session.user}, "current_lesson"
 	)
-	if pointer and pointer not in locked:
+	# A finished pointer would send "Continue" back to a lesson already done.
+	if pointer and pointer not in locked and pointer not in completed:
 		resume = pointer
 
 	return locked, resume
