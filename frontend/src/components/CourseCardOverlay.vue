@@ -5,8 +5,11 @@
 			:fallback-image="course.data?.image"
 		/>
 		<div class="p-5">
-			<div class="text-3xl-semibold text-ink-gray-9 mb-4">
-				{{ priceLabel }}
+			<div
+				v-if="course.data?.paid_course"
+				class="text-3xl-semibold text-ink-gray-9 mb-4"
+			>
+				{{ course.data.price }}
 			</div>
 			<div v-if="!readOnlyMode">
 				<div v-if="course.data?.membership" class="space-y-2 mb-8">
@@ -234,11 +237,6 @@ function enrollStudent() {
 
 const is_instructor = (): boolean =>
 	isInstructorOf(props.course.data?.instructors, user.data?.username)
-
-const priceLabel = computed<string>(() => {
-	if (props.course.data?.paid_course) return props.course.data?.price || ''
-	return __('Free')
-})
 
 const enrolledLabel = computed<string>(() => {
 	const n = props.course.data?.enrollments ?? 0

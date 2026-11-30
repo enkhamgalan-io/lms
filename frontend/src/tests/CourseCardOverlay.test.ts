@@ -112,3 +112,18 @@ describe('a course without self-enrollment', () => {
 		)
 	})
 })
+
+describe('the price in the course side card', () => {
+	it('is left out of a free course', () => {
+		const wrapper = mountWith({ lessons: 2 }, [])
+		expect(wrapper.text()).not.toContain('Free')
+	})
+
+	it('shows a paid course its price', () => {
+		const wrapper = mountWith(
+			{ lessons: 2, paid_course: 1, price: '₮50,000' },
+			[]
+		)
+		expect(wrapper.text()).toContain('₮50,000')
+	})
+})

@@ -28,6 +28,12 @@
 			</div>
 		</div>
 
+		<SkeletonLoader
+			v-if="myCourses.loading && !myCourses.data"
+			variant="cards"
+			:count="3"
+			class="mt-10"
+		/>
 		<div v-if="myCourses.data?.length" class="mt-10">
 			<div class="flex items-center justify-between mb-3">
 				<h2 class="font-semibold text-md text-ink-gray-9">
@@ -97,6 +103,7 @@
 import { inject } from 'vue'
 import { createResource } from 'frappe-ui'
 import CourseCard from '@/components/CourseCard.vue'
+import SkeletonLoader from '@/components/SkeletonLoader.vue'
 import BatchCard from '@/pages/Batches/components/BatchCard.vue'
 import UpcomingEvaluations from '@/components/UpcomingEvaluations.vue'
 import LiveClassCard from '@/pages/Home/LiveClassCard.vue'
