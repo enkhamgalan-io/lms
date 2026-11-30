@@ -11,11 +11,13 @@
 			@keydown="onKeydown"
 			@blur="onBlur"
 		>
+			<!-- shortcut: reaches into FunnelChart's stage labels, which truncate with no title;
+			     drop it once frappe-ui wraps or titles them. -->
 			<FunnelChart
 				:data="stages"
 				category="label"
 				value="students"
-				class="!gap-4"
+				class="!gap-4 [&_.grid>div>div:first-child]:line-clamp-2 [&_.grid>div>div:first-child]:min-h-[2lh] [&_.grid>div>div:first-child]:whitespace-normal"
 				:title="__('Completion')"
 				:loading="!funnel"
 				:palette="palette"
