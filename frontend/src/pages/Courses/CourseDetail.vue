@@ -129,8 +129,8 @@
 				"
 				variant="solid"
 				class="!size-9"
-				:label="__('Enroll')"
-				:tooltip="__('Enroll')"
+				:label="__('Enroll Students')"
+				:tooltip="__('Enroll Students')"
 				@click="openEnrollForm()"
 			>
 				<template #icon>
@@ -145,7 +145,7 @@
 				<template #prefix>
 					<span class="lucide-plus size-4" />
 				</template>
-				{{ __('Enroll') }}
+				{{ __('Enroll Students') }}
 			</Button>
 		</template>
 
