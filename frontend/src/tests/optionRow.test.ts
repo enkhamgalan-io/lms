@@ -22,4 +22,14 @@ describe('OptionRow', () => {
 		expect(wrapper.classes()).toContain('border')
 		expect(wrapper.classes()).not.toContain('bg-surface-gray-3')
 	})
+
+	it('keeps the control by the first line of a tall option', () => {
+		const wrapper = mount(OptionRow, {
+			slots: { control: '<input type="radio" data-testid="control" />' },
+		})
+		expect(wrapper.classes()).toContain('items-start')
+		expect(
+			wrapper.find('[data-testid="control"]').element.parentElement?.className
+		).toContain('h-[1lh]')
+	})
 })

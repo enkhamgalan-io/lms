@@ -363,13 +363,17 @@
 								v-if="questionDetails.data.type == 'Choices'"
 								:role="questionDetails.data.multiple ? 'group' : 'radiogroup'"
 								:aria-labelledby="questionTextId"
-								class="flex flex-col gap-1.5"
+								class="flex flex-col gap-3"
 							>
 								<template
 									v-for="index in optionOrder(questionDetails.data)"
 									:key="index"
 								>
-									<template v-if="questionDetails.data[`option_${index}`]">
+									<!-- Grouped so an option's file and explanation read as its own, not the next one's. -->
+									<div
+										v-if="questionDetails.data[`option_${index}`]"
+										class="flex flex-col gap-1"
+									>
 										<OptionRow>
 											<template #control>
 												<input
@@ -404,7 +408,7 @@
 														questionDetails.data[`option_${index}_attachment`]
 													"
 													alt=""
-													class="max-h-48 max-w-full rounded-4 object-contain"
+													class="max-h-48 max-w-full self-start rounded-4 object-contain"
 												/>
 											</span>
 											<template
@@ -451,7 +455,7 @@
 											:href="questionDetails.data[`option_${index}_attachment`]"
 											target="_blank"
 											rel="noopener"
-											class="flex items-center gap-1.5 px-3 text-p-sm text-ink-gray-7 underline"
+											class="flex items-center gap-1.5 ps-9 text-p-sm text-ink-gray-7 underline"
 										>
 											<span
 												class="lucide-paperclip size-4 shrink-0"
@@ -470,7 +474,7 @@
 										>
 											{{ questionDetails.data[`explanation_${index}`] }}
 										</div>
-									</template>
+									</div>
 								</template>
 								<div role="status" class="empty:absolute">
 									<FeedbackBanner
