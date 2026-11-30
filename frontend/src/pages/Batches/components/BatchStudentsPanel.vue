@@ -146,25 +146,25 @@ const clearFilter = (): void => {
 const asStudent = (row: ListRowData): BatchStudentRow => row as BatchStudentRow
 
 const columns = computed<ListColumn[]>(() => [
-	{ label: __('Student'), key: 'member_name', width: 'minmax(0, 2fr)' },
+	{ label: __('Student'), key: 'member_name', width: 'minmax(0, 1.2fr)' },
 	{ label: __('Progress'), key: 'progress', width: 'minmax(0, 0.8fr)' },
 	{ label: __('Attendance'), key: 'attendance', width: 'minmax(0, 0.8fr)' },
 	{
 		label: __('Views'),
 		key: 'views',
-		width: 'minmax(0, 0.6fr)',
+		width: 'minmax(0, 0.7fr)',
 		hideOnMobile: true,
 	},
 	{
 		label: __('Courses'),
 		key: 'courses_enrolled',
-		width: 'minmax(0, 0.6fr)',
+		width: 'minmax(0, 0.8fr)',
 		hideOnMobile: true,
 	},
 	{
 		label: __('Last active'),
 		key: 'last_active',
-		width: 'minmax(0, 1fr)',
+		width: 'minmax(0, 1.1fr)',
 		hideOnMobile: true,
 	},
 	{ label: '', key: 'actions', width: '3rem', kind: 'actions' },

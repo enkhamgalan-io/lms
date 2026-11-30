@@ -159,18 +159,18 @@ const paymentColumn = (): ListColumn[] =>
 		: []
 
 const columns = computed<ListColumn[]>(() => [
-	{ label: __('Name'), key: 'member_name', width: 'minmax(0, 2fr)' },
+	{ label: __('Name'), key: 'member_name', width: 'minmax(0, 1.2fr)' },
 	{ label: __('Progress'), key: 'progress', width: 'minmax(0, 0.8fr)' },
 	{
 		label: __('Views'),
 		key: 'views',
-		width: 'minmax(0, 0.6fr)',
+		width: 'minmax(0, 0.7fr)',
 		hideOnMobile: true,
 	},
 	{
 		label: __('Courses'),
 		key: 'courses_enrolled',
-		width: 'minmax(0, 0.6fr)',
+		width: 'minmax(0, 0.8fr)',
 		hideOnMobile: true,
 	},
 	...paymentColumn(),
