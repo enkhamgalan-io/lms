@@ -13,6 +13,7 @@ import { sidebarSettingsPage } from '@/components/Settings/Sidebar/sidebar'
 // itself once the component is converted.
 // @ts-expect-error TS7016: untyped SFC
 import BrandSettings from '@/components/Settings/BrandSettings.vue'
+import CertificateSettings from '@/components/Settings/CertificateSettings.vue'
 import PaymentGateways from '@/components/Settings/PaymentGateways/PaymentGateways.vue'
 import { organizationsSettingsPage } from '@/components/Settings/Members/organizations'
 import Coupons from '@/components/Settings/Coupons/Coupons.vue'
@@ -547,6 +548,12 @@ export const settingsTree: SettingsGroup[] = [
 				slug: 'branding',
 				icon: 'lucide-palette',
 				page: { kind: 'custom', component: markRaw(BrandSettings) },
+			},
+			{
+				label: __('Certificate'),
+				slug: 'certificate',
+				icon: 'lucide-award',
+				page: { kind: 'custom', component: markRaw(CertificateSettings) },
 			},
 			sidebarSettingsPage,
 			{

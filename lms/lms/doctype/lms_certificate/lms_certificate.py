@@ -1,12 +1,15 @@
 # Copyright (c) 2021, FOSS United and contributors
 # For license information, please see license.txt
 
+import base64
+
 import frappe
 from frappe import _
 from frappe.email.doctype.email_template.email_template import get_email_template
 from frappe.model.document import Document
 from frappe.model.naming import make_autoname
-from frappe.utils import nowdate
+from frappe.utils import cint, escape_html, format_date, get_fullname, nowdate
+from markupsafe import Markup
 from pypika import Case
 
 from lms.lms.permissions import can_author_batch, can_author_course, is_site_administrator
@@ -365,3 +368,138 @@ def get_permission_query_conditions(user):
 def on_doctype_update():
 	# Backs the locking (member, course, batch_name) read in api.save_*_details.
 	frappe.db.add_index("LMS Certificate", ["member", "course", "batch_name"])
+
+
+# The LMS Settings fields the certificate template reads; a preview passes unsaved values for them.
+CERTIFICATE_FIELDS = (
+	"certificate_title",
+	"certificate_intro",
+	"certificate_text",
+	"certificate_accent_color",
+	"certificate_logo",
+	"certificate_background",
+	"certificate_show_score",
+	"certificate_show_lessons",
+	"certificate_signer_1_name",
+	"certificate_signer_1_title",
+	"certificate_signer_1_signature",
+	"certificate_signer_2_name",
+	"certificate_signer_2_title",
+	"certificate_signer_2_signature",
+)
+SAMPLE_SCORE = 92
+
+
+def _text(value) -> Markup:
+	# Frappe's Jinja does not autoescape, and these come from Moderators' settings.
+	return Markup(escape_html(value or ""))
+
+
+def get_certificate_details(doc) -> dict:
+	"""What the certificate template prints for `doc`: the wording and look set under
+	Settings > Certificate, or the unsaved values a preview passes. Every text is escaped."""
+	preview = frappe.flags.certificate_preview
+	settings = preview or frappe.get_cached_doc("LMS Settings")
+	course_title = (
+		doc.course_title
+		or (doc.course and frappe.db.get_value("LMS Course", doc.course, "title"))
+		or doc.batch_title
+		or ""
+	)
+	wording = settings.get("certificate_text") or _(
+		"has successfully completed the {course} course including all required assessments on {date}."
+	)
+	body = (
+		escape_html(wording)
+		.replace("{course}", f"<strong>{escape_html(course_title)}</strong>")
+		.replace("{date}", escape_html(format_date(doc.issue_date, "medium")))
+	)
+	signers = [
+		{
+			"name": _text(settings.get(f"certificate_signer_{n}_name")),
+			"title": _text(settings.get(f"certificate_signer_{n}_title")),
+			"signature": settings.get(f"certificate_signer_{n}_signature"),
+		}
+		for n in (1, 2)
+		if settings.get(f"certificate_signer_{n}_name")
+	]
+	return frappe._dict(
+		title=_text(settings.get("certificate_title")),
+		intro=_text(settings.get("certificate_intro") or _("This is to certify that")),
+		body=Markup(body),
+		accent=settings.get("certificate_accent_color") or None,
+		logo=settings.get("certificate_logo")
+		or frappe.db.get_single_value("Website Settings", "banner_image"),
+		brand_name=_text(frappe.db.get_single_value("Website Settings", "app_name")),
+		background=settings.get("certificate_background"),
+		score=(SAMPLE_SCORE if preview else _certificate_score(doc))
+		if cint(settings.get("certificate_show_score"))
+		else None,
+		contents=[_text(title) for title in _certificate_contents(doc)]
+		if cint(settings.get("certificate_show_lessons"))
+		else [],
+		signers=signers,
+	)
+
+
+def _certificate_score(doc):
+	"""A batch's final score, or the member's quiz average on the course; None without one."""
+	if doc.batch_name:
+		return frappe.db.get_value(
+			"LMS Batch Enrollment", {"batch": doc.batch_name, "member": doc.member}, "final_score"
+		)
+	from lms.lms.api import _course_quiz_scores
+
+	return _course_quiz_scores(doc.member).get(doc.course) if doc.course else None
+
+
+def _certificate_contents(doc) -> list[str]:
+	"""A course certificate lists the course's chapters; a batch one without a course, its courses."""
+	if doc.course:
+		chapters = frappe.get_all(
+			"Chapter Reference", {"parent": doc.course}, pluck="chapter", order_by="idx"
+		)
+		titles = dict(
+			frappe.get_all(
+				"Course Chapter", {"name": ("in", chapters or [""])}, ["name", "title"], as_list=True
+			)
+		)
+		return [titles[c] for c in chapters if c in titles]
+	courses = frappe.get_all("Batch Course", {"parent": doc.batch_name}, pluck="course", order_by="idx")
+	titles = dict(
+		frappe.get_all("LMS Course", {"name": ("in", courses or [""])}, ["name", "title"], as_list=True)
+	)
+	return [titles[c] for c in courses if c in titles]
+
+
+@frappe.whitelist(methods=["POST"])
+def get_certificate_preview(settings: dict | str | None = None) -> str:
+	"""The certificate PDF, base64, for a sample learner with `settings`, the unsaved values
+	of Settings > Certificate, so its editor can show the result as it types."""
+	frappe.has_permission("LMS Settings", "write", throw=True)
+	values = frappe.parse_json(settings) or {}
+	if not isinstance(values, dict):
+		frappe.throw(_("Settings must be an object."))
+
+	course = frappe.get_all("LMS Course", {"published": 1}, ["name", "title"], order_by="creation", limit=1)
+	doc = frappe.new_doc("LMS Certificate")
+	doc.update(
+		{
+			"member": frappe.session.user,
+			"member_name": get_fullname(),
+			"issue_date": nowdate(),
+			"course": course[0].name if course else None,
+			"course_title": course[0].title if course else _("Sample course"),
+		}
+	)
+	frappe.flags.certificate_preview = frappe._dict(
+		{field: values.get(field) for field in CERTIFICATE_FIELDS}
+	)
+	try:
+		# The PDF itself, so the preview is exactly what a learner downloads.
+		pdf = frappe.get_print(
+			"LMS Certificate", None, get_default_certificate_template(), doc=doc, as_pdf=True, no_letterhead=1
+		)
+	finally:
+		frappe.flags.certificate_preview = None
+	return base64.b64encode(pdf).decode()

@@ -19235,3 +19235,105 @@ msgstr "Сэргээх холбоос и-мэйлээр илгээгдлээ"
 #: frappe/www/login.html
 msgid "QR code to scan with your authenticator app"
 msgstr "Баталгаажуулах апп-аараа уншуулах QR код"
+
+msgid "A batch's final score, or a course's quiz average."
+msgstr "Багцын эцсийн оноо, эсвэл сургалтын асуулт хариултын дундаж."
+
+msgid "A course's chapters, or a batch's courses."
+msgstr "Сургалтын бүлгүүд, эсвэл багцын сургалтууд."
+
+msgid "A heading above the text, such as ГЭРЧИЛГЭЭ. Leave empty for none."
+msgstr "Текстийн дээрх гарчиг, жишээ нь ГЭРЧИЛГЭЭ. Гарчиггүй бол хоосон орхино уу."
+
+msgid "Accent Color"
+msgstr "Онцлох өнгө"
+
+msgid "Background Image"
+msgstr "Дэвсгэр зураг"
+
+msgid "Certificate Logo"
+msgstr "Гэрчилгээний лого"
+
+msgid "Certificate Text"
+msgstr "Гэрчилгээний текст"
+
+msgid "Certificate Title"
+msgstr "Гэрчилгээний гарчиг"
+
+msgid "Certificate preview"
+msgstr "Гэрчилгээг урьдчилан харах"
+
+msgid "Certificate saved"
+msgstr "Гэрчилгээ хадгалагдлаа"
+
+msgid "Contents"
+msgstr "Агуулга"
+
+msgid "Could not draw the preview."
+msgstr "Урьдчилсан харагдацыг зурж чадсангүй."
+
+msgid "Could not save the certificate"
+msgstr "Гэрчилгээг хадгалж чадсангүй"
+
+msgid "Empty uses the brand logo."
+msgstr "Хоосон бол брэндийн логог ашиглана."
+
+msgid "Evaluated By"
+msgstr "Үнэлсэн"
+
+msgid "First Signature"
+msgstr "Нэгдүгээр гарын үсэг"
+
+msgid "First Signer"
+msgstr "Нэгдүгээр гарын үсэг зурагч"
+
+msgid "First Signer's Position"
+msgstr "Нэгдүгээр гарын үсэг зурагчийн албан тушаал"
+
+msgid "Opening Line"
+msgstr "Эхлэлийн мөр"
+
+msgid "Preview with a sample learner"
+msgstr "Жишээ суралцагчаар урьдчилан харах"
+
+msgid "Sample course"
+msgstr "Жишээ сургалт"
+
+msgid "Second Signature"
+msgstr "Хоёрдугаар гарын үсэг"
+
+msgid "Second Signer"
+msgstr "Хоёрдугаар гарын үсэг зурагч"
+
+msgid "Second Signer's Position"
+msgstr "Хоёрдугаар гарын үсэг зурагчийн албан тушаал"
+
+msgid "Settings must be an object."
+msgstr "Тохиргоо нь объект байх ёстой."
+
+msgid "Show Contents"
+msgstr "Агуулгыг харуулах"
+
+msgid "Signatures"
+msgstr "Гарын үсэг"
+
+msgid "The line above the learner's name. Empty uses \"This is to certify that\"."
+msgstr "Суралцагчийн нэрийн дээрх мөр. Хоосон бол \"Энэхүү гэрчилгээгээр\" гэж бичнэ."
+
+msgid "The line below the name. {course} and {date} are replaced. Empty uses the standard wording."
+msgstr "Нэрийн доорх мөр. {course} болон {date}-ийг орлуулна. Хоосон бол стандарт текстийг ашиглана."
+
+msgid "This is to certify that"
+msgstr "Энэхүү гэрчилгээгээр"
+
+msgid "What a certificate says and looks like. The preview updates as you type."
+msgstr "Гэрчилгээний текст болон харагдах байдал. Бичих тусам урьдчилсан харагдац шинэчлэгдэнэ."
+
+msgid "e.g. CERTIFICATE"
+msgstr "ж.нь: ГЭРЧИЛГЭЭ"
+
+msgid "has successfully completed the {course} course including all required assessments on {date}."
+msgstr "нь {course} сургалтыг шаардлагатай бүх үнэлгээний хамт {date}-нд амжилттай дүүргэсэн болохыг гэрчилнэ."
+
+msgid "{course} and {date} are replaced with the course and the issue date."
+msgstr "{course} болон {date}-ийг сургалтын нэр, олгосон огноогоор орлуулна."
