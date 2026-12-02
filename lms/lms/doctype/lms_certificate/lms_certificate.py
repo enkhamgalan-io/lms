@@ -1,6 +1,8 @@
 # Copyright (c) 2021, FOSS United and contributors
 # For license information, please see license.txt
 
+import base64
+
 import frappe
 from frappe import _
 from frappe.email.doctype.email_template.email_template import get_email_template
@@ -472,8 +474,8 @@ def _certificate_contents(doc) -> list[str]:
 
 @frappe.whitelist(methods=["POST"])
 def get_certificate_preview(settings: dict | str | None = None) -> str:
-	"""The default certificate template rendered for a sample learner with `settings`, the
-	unsaved values of Settings > Certificate, so its editor can show the result as it types."""
+	"""The certificate PDF, base64, for a sample learner with `settings`, the unsaved values
+	of Settings > Certificate, so its editor can show the result as it types."""
 	frappe.has_permission("LMS Settings", "write", throw=True)
 	values = frappe.parse_json(settings) or {}
 	if not isinstance(values, dict):
@@ -490,12 +492,14 @@ def get_certificate_preview(settings: dict | str | None = None) -> str:
 			"course_title": course[0].title if course else _("Sample course"),
 		}
 	)
-	template = frappe.get_doc("Print Format", get_default_certificate_template())
 	frappe.flags.certificate_preview = frappe._dict(
 		{field: values.get(field) for field in CERTIFICATE_FIELDS}
 	)
 	try:
-		html = frappe.render_template(template.html or "", {"doc": doc})
+		# The PDF itself, so the preview is exactly what a learner downloads.
+		pdf = frappe.get_print(
+			"LMS Certificate", None, get_default_certificate_template(), doc=doc, as_pdf=True, no_letterhead=1
+		)
 	finally:
 		frappe.flags.certificate_preview = None
-	return f"<style>{template.css or ''}</style>{html}"
+	return base64.b64encode(pdf).decode()
