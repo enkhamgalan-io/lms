@@ -96,7 +96,24 @@
 		"column_break_gcgv",
 		"contact_us_url",
 		"jobs_tab",
-		"allow_job_posting"
+		"allow_job_posting",
+		"certificate_tab",
+		"certificate_title",
+		"certificate_intro",
+		"certificate_text",
+		"certificate_accent_color",
+		"certificate_logo",
+		"certificate_background",
+		"certificate_show_score",
+		"certificate_show_lessons",
+		"certificate_signers_section",
+		"certificate_signer_1_name",
+		"certificate_signer_1_title",
+		"certificate_signer_1_signature",
+		"certificate_signers_column",
+		"certificate_signer_2_name",
+		"certificate_signer_2_title",
+		"certificate_signer_2_signature"
 	],
 	"fields": [
 		{
@@ -617,13 +634,105 @@
 			"fieldname": "enforce_programming_exercise_passing",
 			"fieldtype": "Check",
 			"label": "Enforce Programming Exercise Passing"
+		},
+		{
+			"fieldname": "certificate_tab",
+			"fieldtype": "Tab Break",
+			"label": "Certificate"
+		},
+		{
+			"description": "A heading above the text, such as ГЭРЧИЛГЭЭ. Leave empty for none.",
+			"fieldname": "certificate_title",
+			"fieldtype": "Data",
+			"label": "Certificate Title"
+		},
+		{
+			"description": "The line above the learner's name. Empty uses \"This is to certify that\".",
+			"fieldname": "certificate_intro",
+			"fieldtype": "Data",
+			"label": "Opening Line"
+		},
+		{
+			"description": "The line below the name. {course} and {date} are replaced. Empty uses the standard wording.",
+			"fieldname": "certificate_text",
+			"fieldtype": "Small Text",
+			"label": "Certificate Text"
+		},
+		{
+			"fieldname": "certificate_accent_color",
+			"fieldtype": "Color",
+			"label": "Accent Color"
+		},
+		{
+			"description": "Empty uses the brand logo.",
+			"fieldname": "certificate_logo",
+			"fieldtype": "Attach Image",
+			"label": "Certificate Logo"
+		},
+		{
+			"fieldname": "certificate_background",
+			"fieldtype": "Attach Image",
+			"label": "Background Image"
+		},
+		{
+			"default": "0",
+			"description": "A batch's final score, or a course's quiz average.",
+			"fieldname": "certificate_show_score",
+			"fieldtype": "Check",
+			"label": "Show Score"
+		},
+		{
+			"default": "0",
+			"description": "A course's chapters, or a batch's courses.",
+			"fieldname": "certificate_show_lessons",
+			"fieldtype": "Check",
+			"label": "Show Contents"
+		},
+		{
+			"fieldname": "certificate_signers_section",
+			"fieldtype": "Section Break",
+			"label": "Signatures"
+		},
+		{
+			"fieldname": "certificate_signer_1_name",
+			"fieldtype": "Data",
+			"label": "First Signer"
+		},
+		{
+			"fieldname": "certificate_signer_1_title",
+			"fieldtype": "Data",
+			"label": "First Signer's Position"
+		},
+		{
+			"fieldname": "certificate_signer_1_signature",
+			"fieldtype": "Attach Image",
+			"label": "First Signature"
+		},
+		{
+			"fieldname": "certificate_signers_column",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "certificate_signer_2_name",
+			"fieldtype": "Data",
+			"label": "Second Signer"
+		},
+		{
+			"fieldname": "certificate_signer_2_title",
+			"fieldtype": "Data",
+			"label": "Second Signer's Position"
+		},
+		{
+			"fieldname": "certificate_signer_2_signature",
+			"fieldtype": "Attach Image",
+			"label": "Second Signature"
 		}
 	],
 	"grid_page_length": 50,
 	"index_web_pages_for_search": 1,
 	"issingle": 1,
 	"links": [],
-	"modified": "2026-11-26 10:00:00.000000",
+	"modified": "2026-12-03 10:00:00.000000",
 	"modified_by": "Administrator",
 	"module": "LMS",
 	"name": "LMS Settings",
